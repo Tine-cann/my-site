@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>About Me</title>
+    </head>
+    <body>
+        <header>
+            <h1>Kristine</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section id="about">
+                <h2>About me</h2>
+                <p>I like to draw and play games in my free time.
+                    I am also a part of Project IX though that name is temporary,
+                    one of the artist there. It is a group of friends working together 
+                    to make comics and stories. 
+                </p>
+                
+                <img src="logo.jpg" alt="logo of Project IX" width="150" height="150">
+                <p>Logo of Project IX that I created.</p>
+
+                <h3>3 things that I like</h3>
+                <ul>
+                    <li>Playing games</li>
+                    <li>Drawing</li>
+                    <li>Talking to my friends online</li>
+                </ul>
+            </section>
+
+            <section id="contact">
+                <h2>Contact me</h2>
+                <form>
+                    <label for="name">Full Name</label>
+                    <input id="name" type="text" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required>
+
+                    <fieldset>
+                        <legend>Preferred contact</legend>
+                        <label><input type="radio" name="contact" value="email" checked> Email</label>
+                        <label><input type="radio" name="contact" value="phone"> Phone</label>
+                    </fieldset>
+
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Kristine</p>
+        </footer>
+    </body>
+</html>
